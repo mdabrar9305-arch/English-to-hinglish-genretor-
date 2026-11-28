@@ -1,0 +1,6 @@
+{
+  "name": "Hinglish Translator",
+  "description": "English to Hinglish AI translator with history, favorites, voice typing, speech playback, and private cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
